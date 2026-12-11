@@ -1,0 +1,31 @@
+.nw-toast {
+  position: fixed;
+  z-index: 100;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  max-width: calc(100vw - 2rem);
+  padding: .3rem .3rem .3rem 1rem;
+  border: 1px solid #396781;
+  border-radius: .75rem;
+  background: #102e43;
+  color: #f2f8fc;
+  font: 500 .9rem/1.4 system-ui, sans-serif;
+  box-shadow: 0 4px 20px #03111e40;
+}
+.nw-toast > svg { flex: none; color: #83e4ef; }
+.nw-toast-close {
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: .5rem;
+  background: transparent;
+  color: #bbceda;
+  font-size: 1.25rem;
+}
+.nw-toast-close:hover, .nw-toast-close:focus-visible {
+  background: #204258;
+  color: white;
+}
